@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T17:03:11Z",
+  "updated_at_utc": "2026-12-25T17:05:07Z",
   "watchlist_as_of_date": "2026-09-22",
   "selection_policy": "Each theme contains six representative mainland-distributed public funds. Index funds and ETF feeder funds are preferred for transparent theme exposure; A shares are used where available.",
   "theme_count": 10,
@@ -15,48 +15,48 @@
         {
           "code": "008585",
           "name": "华夏人工智能ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.2208,
+          "date": "2026-12-25",
+          "nav": 1.1885,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012733",
           "name": "易方达中证人工智能主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.5358,
+          "date": "2026-12-25",
+          "nav": 1.4951,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "011839",
           "name": "天弘中证人工智能主题ETF发起联接A",
-          "date": "2026-12-24",
-          "nav": 1.3512,
+          "date": "2026-12-25",
+          "nav": 1.3152,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "017853",
           "name": "易方达云计算ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3283,
+          "date": "2026-12-25",
+          "nav": 1.3101,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "019868",
           "name": "华夏云计算与大数据ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3777,
+          "date": "2026-12-25",
+          "nav": 1.3592,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012321",
           "name": "东财云计算增强A",
-          "date": "2026-12-24",
-          "nav": 1.2938,
+          "date": "2026-12-25",
+          "nav": 1.2758,
           "source": "akshare",
           "status": "ok"
         }
@@ -71,48 +71,48 @@
         {
           "code": "007300",
           "name": "国联安中证半导体ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.9867,
+          "date": "2026-12-25",
+          "nav": 2.8887,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "008281",
           "name": "国泰CES半导体芯片行业ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.9163,
+          "date": "2026-12-25",
+          "nav": 1.8583,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "008887",
           "name": "华夏国证半导体芯片ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.4475,
+          "date": "2026-12-25",
+          "nav": 1.401,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012629",
           "name": "广发国证半导体芯片ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.9868,
+          "date": "2026-12-25",
+          "nav": 0.9555,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "019632",
           "name": "国泰半导体设备ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.1826,
+          "date": "2026-12-25",
+          "nav": 2.0823,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "020356",
           "name": "华夏半导体材料设备ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.5874,
+          "date": "2026-12-25",
+          "nav": 2.4709,
           "source": "akshare",
           "status": "ok"
         }
@@ -127,48 +127,48 @@
         {
           "code": "012737",
           "name": "广发创新药ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.5597,
+          "date": "2026-12-25",
+          "nav": 0.5525,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012781",
           "name": "银华中证创新药产业ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 0.6502,
+          "date": "2026-12-25",
+          "nav": 0.6419,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "014117",
           "name": "国泰创新药ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.8377,
+          "date": "2026-12-25",
+          "nav": 0.8317,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "014564",
           "name": "天弘创新药精选50ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3144,
+          "date": "2026-12-25",
+          "nav": 1.3052,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "019666",
           "name": "易方达中证创新药产业ETF联接发起式A",
-          "date": "2026-12-24",
-          "nav": 0.9531,
+          "date": "2026-12-25",
+          "nav": 0.941,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "019670",
           "name": "广发港股创新药ETF联接(QDII)A",
-          "date": "2026-12-24",
-          "nav": 1.3321,
+          "date": "2026-12-25",
+          "nav": 1.3312,
           "source": "akshare",
           "status": "ok"
         }
@@ -183,48 +183,48 @@
         {
           "code": "000216",
           "name": "华安黄金ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.7116,
+          "date": "2026-12-25",
+          "nav": 2.7004,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "000307",
           "name": "易方达黄金ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.5706,
+          "date": "2026-12-25",
+          "nav": 2.5601,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "002610",
           "name": "博时黄金ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.5531,
+          "date": "2026-12-25",
+          "nav": 2.5428,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "004432",
           "name": "南方有色金属ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3073,
+          "date": "2026-12-25",
+          "nav": 1.297,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "016707",
           "name": "华夏有色金属ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3187,
+          "date": "2026-12-25",
+          "nav": 1.3102,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "013942",
           "name": "华宝中证稀有金属指数增强发起A",
-          "date": "2026-12-24",
-          "nav": 0.7884,
+          "date": "2026-12-25",
+          "nav": 0.7874,
           "source": "akshare",
           "status": "ok"
         }
@@ -239,48 +239,48 @@
         {
           "code": "009051",
           "name": "易方达中证红利ETF联接发起式A",
-          "date": "2026-12-24",
-          "nav": 1.2421,
+          "date": "2026-12-25",
+          "nav": 1.2469,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012643",
           "name": "招商中证红利ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.1479,
+          "date": "2026-12-25",
+          "nav": 1.1523,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012761",
           "name": "华泰柏瑞上证红利ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.1504,
+          "date": "2026-12-25",
+          "nav": 1.154,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "007466",
           "name": "华泰柏瑞中证红利低波ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.684,
+          "date": "2026-12-25",
+          "nav": 1.6923,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "008114",
           "name": "天弘中证红利低波动100联接A",
-          "date": "2026-12-24",
-          "nav": 1.7284,
+          "date": "2026-12-25",
+          "nav": 1.7347,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "018387",
           "name": "华泰柏瑞港股通红利ETF联接基金A",
-          "date": "2026-12-24",
-          "nav": 1.3037,
+          "date": "2026-12-25",
+          "nav": 1.2978,
           "source": "akshare",
           "status": "ok"
         }
@@ -295,48 +295,48 @@
         {
           "code": "007817",
           "name": "国泰中证全指通信设备ETF联接A",
-          "date": "2026-12-24",
-          "nav": 2.2276,
+          "date": "2026-12-25",
+          "nav": 2.1445,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "008086",
           "name": "华夏中证5G通信主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.7474,
+          "date": "2026-12-25",
+          "nav": 1.6847,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "008889",
           "name": "银华中证5G通信主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.365,
+          "date": "2026-12-25",
+          "nav": 1.3173,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "020691",
           "name": "博时中证全指通信设备指数发起式A",
-          "date": "2026-12-24",
-          "nav": 1.879,
+          "date": "2026-12-25",
+          "nav": 1.8089,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "020899",
           "name": "天弘中证全指通信设备指数发起A",
-          "date": "2026-12-24",
-          "nav": 2.0318,
+          "date": "2026-12-25",
+          "nav": 1.9553,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "021933",
           "name": "富国中证通信设备主题ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 2.0283,
+          "date": "2026-12-25",
+          "nav": 1.9534,
           "source": "akshare",
           "status": "ok"
         }
@@ -351,48 +351,48 @@
         {
           "code": "012319",
           "name": "东财消费电子增强A",
-          "date": "2026-12-24",
-          "nav": 1.1212,
+          "date": "2026-12-25",
+          "nav": 1.0787,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "015876",
           "name": "富国中证消费电子主题ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 1.3576,
+          "date": "2026-12-25",
+          "nav": 1.3179,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "015894",
           "name": "平安中证消费电子主题ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 1.2521,
+          "date": "2026-12-25",
+          "nav": 1.2167,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "016007",
           "name": "招商中证消费电子主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.4661,
+          "date": "2026-12-25",
+          "nav": 1.4247,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "018300",
           "name": "华夏消费电子ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.3905,
+          "date": "2026-12-25",
+          "nav": 1.3383,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "018896",
           "name": "易方达消费电子ETF联接A",
-          "date": "2026-12-24",
-          "nav": 1.6395,
+          "date": "2026-12-25",
+          "nav": 1.5924,
           "source": "akshare",
           "status": "ok"
         }
@@ -407,47 +407,47 @@
         {
           "code": "020650",
           "name": "博时国证粮食产业ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 0.8731,
+          "date": "2026-12-25",
+          "nav": 0.8674,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "021086",
           "name": "鹏华国证粮食产业ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 0.8785,
+          "date": "2026-12-25",
+          "nav": 0.8727,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "010769",
           "name": "天弘中证农业主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.7246,
+          "date": "2026-12-25",
+          "nav": 0.7251,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "015878",
           "name": "富国中证农业主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.7381,
+          "date": "2026-12-25",
+          "nav": 0.7386,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012724",
           "name": "国泰中证畜牧养殖ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.6609,
+          "date": "2026-12-25",
+          "nav": 0.6608,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "014414",
           "name": "招商中证畜牧养殖ETF联接A",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "nav": 0.749,
           "source": "akshare",
           "status": "ok"
@@ -463,48 +463,48 @@
         {
           "code": "013179",
           "name": "广发国证新能源车电池ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.5623,
+          "date": "2026-12-25",
+          "nav": 0.5612,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "010805",
           "name": "东财新能源车A",
-          "date": "2026-12-24",
-          "nav": 0.8691,
+          "date": "2026-12-25",
+          "nav": 0.8652,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "011512",
           "name": "天弘中证新能源车A",
-          "date": "2026-12-24",
-          "nav": 0.8456,
+          "date": "2026-12-25",
+          "nav": 0.8418,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "012862",
           "name": "汇添富中证电池主题ETF发起式联接A",
-          "date": "2026-12-24",
-          "nav": 0.5216,
+          "date": "2026-12-25",
+          "nav": 0.5181,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "015873",
           "name": "工银锂电池ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.6021,
+          "date": "2026-12-25",
+          "nav": 0.601,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "016019",
           "name": "招商中证电池主题ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.5669,
+          "date": "2026-12-25",
+          "nav": 0.5631,
           "source": "akshare",
           "status": "ok"
         }
@@ -519,48 +519,48 @@
         {
           "code": "024748",
           "name": "博时中证卫星产业指数A",
-          "date": "2026-12-24",
-          "nav": 0.7426,
+          "date": "2026-12-25",
+          "nav": 0.7271,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "024194",
           "name": "永赢国证商用卫星通信产业ETF发起联接A",
-          "date": "2026-12-24",
-          "nav": 1.023,
+          "date": "2026-12-25",
+          "nav": 0.9967,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "018027",
           "name": "嘉实中证智选航空航天科技ETF发起联接A",
-          "date": "2026-12-24",
-          "nav": 0.746,
+          "date": "2026-12-25",
+          "nav": 0.7447,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "501019",
           "name": "国泰国证航天军工指数(LOF)A",
-          "date": "2026-12-24",
-          "nav": 1.0488,
+          "date": "2026-12-25",
+          "nav": 1.0437,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "003017",
           "name": "广发中证军工ETF联接A",
-          "date": "2026-12-24",
-          "nav": 0.9397,
+          "date": "2026-12-25",
+          "nav": 0.9323,
           "source": "akshare",
           "status": "ok"
         },
         {
           "code": "001475",
           "name": "易方达国防军工混合A",
-          "date": "2026-12-24",
-          "nav": 1.869,
+          "date": "2026-12-25",
+          "nav": 1.846,
           "source": "akshare",
           "status": "ok"
         }
