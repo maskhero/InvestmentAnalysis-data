@@ -3,15 +3,15 @@
     "pair": "USD/CNY",
     "base": "USD",
     "quote": "CNY",
-    "date": "2026-12-26",
-    "rate": 6.6803,
+    "date": "2026-12-27",
+    "rate": 6.6808,
     "source": "yfinance"
   },
   {
     "pair": "EUR/CNY",
     "base": "EUR",
     "quote": "CNY",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "rate": 7.1251,
     "source": "yfinance"
   },
@@ -19,23 +19,23 @@
     "pair": "HKD/CNY",
     "base": "HKD",
     "quote": "CNY",
-    "date": "2026-12-26",
-    "rate": 0.8519,
+    "date": "2026-12-27",
+    "rate": 0.8518,
     "source": "yfinance"
   },
   {
     "pair": "AUD/CNY",
     "base": "AUD",
     "quote": "CNY",
-    "date": "2026-12-26",
-    "rate": 4.3462,
+    "date": "2026-12-27",
+    "rate": 4.3573,
     "source": "yfinance"
   },
   {
     "pair": "JPY/CNY",
     "base": "JPY",
     "quote": "CNY",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "rate": 0.041108,
     "source": "yfinance"
   },
