@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-26T08:55:02.798499+00:00",
+  "updated_at_utc": "2026-12-27T09:09:47.162197+00:00",
   "source_commit": "00b6583e3c176901bb1cf5e4cfb9f08dbc821fe6",
   "history_start": "2021-01-01",
   "status": "ok",
@@ -31,7 +31,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:26.291739+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:16.830180+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -45,7 +45,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:27.827293+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:17.175425+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -59,7 +59,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:28.146624+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:17.399811+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -73,7 +73,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:28.473056+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:17.661341+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -87,7 +87,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:29.018057+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:17.858128+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -101,7 +101,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:29.299735+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:18.108894+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -115,7 +115,7 @@
       "group": "broad_market",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:29.559613+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:18.338822+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -129,7 +129,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:29.851797+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:18.574586+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -143,7 +143,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:30.136461+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:18.804838+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -157,7 +157,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:30.408640+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:19.026270+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -171,7 +171,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:30.670542+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:19.313665+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -185,7 +185,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:30.936269+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:19.566313+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -199,7 +199,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:31.250384+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:19.821523+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -213,7 +213,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:31.612298+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:20.062361+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -227,7 +227,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:31.906529+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:20.298565+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -241,7 +241,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:32.174787+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:20.538318+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -255,7 +255,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:32.462758+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:20.810648+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -269,7 +269,7 @@
       "group": "sector",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:32.733170+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:21.053887+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -283,7 +283,7 @@
       "group": "asset_reference",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:32.993666+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:21.266788+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -297,7 +297,7 @@
       "group": "asset_reference",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:33.280083+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:21.498562+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -311,7 +311,7 @@
       "group": "asset_reference",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:33.569176+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:21.759293+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -325,7 +325,7 @@
       "group": "asset_reference",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:33.861802+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:22.018481+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -339,7 +339,7 @@
       "group": "asset_reference",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:34.141796+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:22.249301+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -353,7 +353,7 @@
       "group": "rate_indicator",
       "adjustment": "raw_close_with_separate_adjusted_close_and_actions",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:34.380928+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:22.473945+00:00",
       "quote_date": "2026-12-24"
     },
     {
@@ -368,7 +368,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:34.602880+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:22.677265+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -383,7 +383,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:35.390000+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:23.256398+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -398,7 +398,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:35.904722+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:23.651290+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -413,7 +413,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:36.261228+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:24.026838+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -428,7 +428,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:36.605754+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:24.508676+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -443,7 +443,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:37.038958+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:27.144218+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -458,7 +458,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:37.376857+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:27.478360+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -473,7 +473,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:37.708648+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:28.951660+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -488,7 +488,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:37.964825+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:29.327872+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -503,7 +503,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:38.308764+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:30.188002+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -518,7 +518,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:38.639166+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:30.522114+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -533,7 +533,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:39.481265+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:32.178004+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -548,7 +548,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:39.910895+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:32.578729+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -563,7 +563,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:41.628184+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:33.351908+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -578,7 +578,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:42.077454+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:33.732117+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -593,7 +593,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:42.971969+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:34.498277+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -608,7 +608,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:43.357990+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:34.882901+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -623,7 +623,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:44.105055+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:35.982318+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -638,7 +638,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:44.541466+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:36.290131+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -653,7 +653,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:45.438550+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:37.425041+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -668,7 +668,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:45.932470+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:37.880721+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -683,7 +683,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:46.281325+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:38.224390+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -698,7 +698,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:46.617463+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:38.670655+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -713,7 +713,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:47.401720+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:40.080804+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -728,7 +728,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:47.714691+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:40.352578+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -743,7 +743,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:48.010944+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:40.767200+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -758,7 +758,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:48.334810+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:41.071833+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -773,7 +773,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:48.835355+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:41.447585+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -788,7 +788,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:49.239000+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:41.670665+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -803,7 +803,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:50.918677+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:41.928404+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -818,7 +818,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:51.285709+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:42.379352+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -833,7 +833,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:51.678639+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:43.005675+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -848,7 +848,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:51.944997+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:43.343080+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -863,7 +863,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:52.840456+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:44.068685+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -878,7 +878,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:53.155256+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:44.298518+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -893,7 +893,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:53.493415+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:44.703471+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -908,7 +908,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:53.780050+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:45.022553+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -923,7 +923,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:55.308459+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:45.361505+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -938,7 +938,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:55.606947+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:45.651269+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -953,7 +953,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:56.250418+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:46.341562+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -968,7 +968,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:56.614914+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:46.691778+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -983,7 +983,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:56.983381+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:47.579484+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -998,7 +998,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:57.253777+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:47.870155+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1013,7 +1013,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:57.500124+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:48.195959+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1028,7 +1028,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:58.627012+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:48.421414+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1043,7 +1043,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:59.222725+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:49.080010+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1058,7 +1058,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:53:59.535206+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:49.420305+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1073,7 +1073,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:00.431967+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:50.622519+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1088,7 +1088,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:00.746232+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:51.027416+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1103,7 +1103,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:01.665973+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:52.045650+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1118,7 +1118,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:02.024115+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:52.351294+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1133,7 +1133,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:02.559022+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:53.108980+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1148,7 +1148,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:02.848033+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:53.293679+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1163,7 +1163,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:03.097764+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:54.621065+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1178,7 +1178,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:03.341548+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:54.837638+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1193,7 +1193,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:04.078293+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:55.440862+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1208,7 +1208,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:04.457550+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:55.702989+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1223,7 +1223,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:04.721955+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:56.103800+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1238,7 +1238,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:05.155873+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:56.443832+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1253,7 +1253,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:05.376110+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:56.646649+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1268,7 +1268,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:05.653626+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:56.842464+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1283,7 +1283,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:06.401376+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:57.603822+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1298,7 +1298,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:06.759959+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:57.842483+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1313,7 +1313,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:07.008282+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:58.138525+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1328,7 +1328,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:07.214684+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:58.339549+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1343,7 +1343,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:08.669337+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:58.649808+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1358,7 +1358,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:09.132225+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:59.054402+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1373,7 +1373,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:09.412847+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:59.334059+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1388,7 +1388,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:09.571880+00:00",
+      "fetched_at_utc": "2026-12-27T09:08:59.586470+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1403,7 +1403,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:10.478118+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:00.927036+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1418,7 +1418,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:10.776446+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:01.236693+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1433,7 +1433,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:12.592591+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:01.976977+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1448,7 +1448,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:12.924866+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:02.302474+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1463,7 +1463,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:15.301221+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:03.444244+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1478,7 +1478,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:15.568315+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:03.841978+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1493,7 +1493,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:16.052893+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:04.392960+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1508,7 +1508,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:16.504187+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:04.542278+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1523,7 +1523,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:18.427643+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:05.425694+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1538,7 +1538,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:18.690718+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:05.601670+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1553,7 +1553,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:19.510305+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:06.787807+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1568,7 +1568,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:19.824372+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:07.104825+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1583,7 +1583,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:20.511278+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:07.488672+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1598,7 +1598,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:20.754494+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:07.786404+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1613,7 +1613,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:22.600318+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:08.160930+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1628,7 +1628,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:22.854557+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:08.311977+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1643,7 +1643,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:23.542037+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:09.127331+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1658,7 +1658,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:23.768169+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:09.516238+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1673,7 +1673,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:24.520791+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:10.225923+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1688,7 +1688,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:24.930854+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:10.474185+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1703,7 +1703,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:26.415655+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:11.816319+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1718,7 +1718,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:26.696331+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:12.060533+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1733,7 +1733,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:27.397918+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:12.716731+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1748,7 +1748,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:27.719489+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:13.035739+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1763,7 +1763,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:28.862404+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:14.140693+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1778,7 +1778,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:29.095731+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:14.365602+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1793,7 +1793,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:29.851943+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:15.745920+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1808,7 +1808,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:30.155336+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:16.083876+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1823,7 +1823,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:30.456609+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:16.287531+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1838,7 +1838,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:31.060643+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:16.528899+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1853,7 +1853,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:32.752075+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:17.589701+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1868,7 +1868,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:33.044590+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:17.873911+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1883,7 +1883,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:34.316030+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:18.947415+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1898,7 +1898,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:34.494543+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:19.162168+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1913,7 +1913,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:35.918729+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:19.921617+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1928,7 +1928,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:36.357305+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:20.233994+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1943,7 +1943,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:38.873688+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:21.423883+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -1958,7 +1958,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:39.095219+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:21.778430+00:00",
       "quote_date": "2026-12-23"
     },
     {
@@ -1973,7 +1973,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:40.395086+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:22.600260+00:00",
       "quote_date": "2026-12-23"
     },
     {
@@ -1988,7 +1988,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:40.673290+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:22.948511+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2003,7 +2003,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:42.533018+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:24.210433+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2018,7 +2018,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:42.858238+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:24.745751+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2033,7 +2033,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:43.805084+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:26.385134+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2048,7 +2048,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:44.173598+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:26.670720+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2063,7 +2063,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:44.818353+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:27.293888+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2078,7 +2078,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:45.066010+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:27.527156+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2093,7 +2093,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:45.660326+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:28.395644+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2108,7 +2108,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:45.850619+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:28.663623+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2123,7 +2123,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:46.158945+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:29.990968+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2138,7 +2138,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:46.420334+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:30.222715+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2153,7 +2153,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:47.145631+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:32.011643+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2168,7 +2168,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:47.531132+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:32.291187+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2183,7 +2183,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:48.136909+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:32.666993+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2198,7 +2198,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:48.429727+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:32.909034+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2213,7 +2213,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:50.237508+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:33.679844+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2228,7 +2228,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:50.535338+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:34.112054+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2243,7 +2243,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:50.763259+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:35.411777+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2258,7 +2258,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:51.165310+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:35.689611+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2273,7 +2273,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:53.140922+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:37.017317+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2288,7 +2288,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:53.444163+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:37.286588+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2303,7 +2303,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:54.049925+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:38.987154+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2318,7 +2318,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:54.340835+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:39.416113+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2333,7 +2333,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:55.658649+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:41.149820+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2348,7 +2348,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:56.036238+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:41.413651+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2363,7 +2363,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:56.994328+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:42.097314+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2378,7 +2378,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:57.204197+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:42.463201+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2393,7 +2393,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:58.240474+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:42.930092+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2408,7 +2408,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:58.591207+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:43.099925+00:00",
       "quote_date": "2026-12-23"
     },
     {
@@ -2423,7 +2423,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:59.205982+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:43.685584+00:00",
       "quote_date": "2026-12-23"
     },
     {
@@ -2438,7 +2438,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:54:59.446201+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:43.879066+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2453,7 +2453,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:00.220980+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:44.500674+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2468,7 +2468,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:00.499737+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:44.739271+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2483,7 +2483,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:01.266933+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:45.385276+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2498,7 +2498,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:01.473190+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:45.574200+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2513,7 +2513,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:01.849308+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:46.027031+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2528,7 +2528,7 @@
       "scope": "research",
       "adjustment": "unadjusted",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:02.249635+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:46.408715+00:00",
       "quote_date": "2026-12-25"
     },
     {
@@ -2543,7 +2543,7 @@
       "scope": "research",
       "adjustment": "cumulative_nav_not_total_return",
       "status": "ok",
-      "fetched_at_utc": "2026-12-26T08:55:02.582286+00:00",
+      "fetched_at_utc": "2026-12-27T09:09:46.731429+00:00",
       "quote_date": "2026-12-25"
     }
   ]
