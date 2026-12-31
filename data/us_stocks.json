@@ -2,22 +2,15 @@
   {
     "code": "ABT",
     "name": "ABBOTT",
-    "date": "2026-12-29",
-    "close": 106.98,
-    "source": "yfinance"
-  },
-  {
-    "code": "DLR",
-    "name": "DLR",
-    "date": "2026-12-29",
-    "close": 171.59,
+    "date": "2026-12-30",
+    "close": 111.44,
     "source": "yfinance"
   },
   {
     "code": "GOOGL",
     "name": "Google",
-    "date": "2026-12-29",
-    "close": 285.55,
+    "date": "2026-12-30",
+    "close": 282.05,
     "source": "yfinance"
   }
 ]
